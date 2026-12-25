@@ -1,51 +1,28 @@
-# Nisar Ahmad Zamani
+# 💫 About Me:
+Hi, I'm Nisar Ahmad Zamani, an AI/ML Engineer focused on NLP, deep learning, and AI agents.  <br>I build practical applications with Python, PyTorch, LangGraph, and FastAPI.  <br>I'm open to collaborating on AI projects.
 
-### AI/ML Engineer | Machine Learning | Deep Learning | NLP | Generative AI
 
-Hi, I'm **Nisar Ahmad Zamani**, an AI/ML Engineer passionate about building intelligent systems and applying artificial intelligence to real-world problems.
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/nisar-ahmad-zamani-440769436/) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/nisar7) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:nisarahmadzamani77@gmail.com) 
 
-I enjoy exploring machine learning algorithms, deep learning architectures, natural language processing, and modern LLM-based applications. I'm continuously learning, experimenting with new technologies, and improving my engineering skills.
+# 💻 Tech Stack:
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Testing-Library](https://img.shields.io/badge/-TestingLibrary-%23E33332?style=for-the-badge&logo=testing-library&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=NisarAhmad7&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=NisarAhmad7&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=NisarAhmad7&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-## About Me
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
-- Working in Machine Learning and AI Engineering.
-- Interested in NLP, Deep Learning, LLMs, RAG, and AI Agents.
-- Enjoy building practical AI applications and exploring new technologies.
-- Believe in understanding fundamentals and learning through hands-on experience.
-- Interested in collaborating with developers and contributing to open-source projects.
-
-## Technical Skills
-
-**Languages:** Python
-
-**Machine Learning:** Scikit-learn, PyTorch, Feature Engineering, Model Training, Model Evaluation.
-
-**Deep Learning & NLP:** Neural Networks, CNNs, Transformers, BERT, Fine-tuning, Self-Attention.
-
-**Generative AI:** LLMs, RAG, LangChain, LangGraph, AI Agents, Multi-Agent Systems, Tool Calling.
-
-**Backend & Deployment:** FastAPI, Streamlit, Docker, Hugging Face, REST APIs.
-
-**Tools:** Git, GitHub, Pandas, NumPy, Matplotlib, SQLite.
-
-## Current Focus
-
-- Exploring advanced Machine Learning and Deep Learning concepts.
-- Building applications with LLMs, RAG, and AI Agents.
-- Improving software engineering and system design skills.
-- Exploring AI research and modern architectures.
-
-## Open Source
-
-I'm interested in contributing to open-source AI/ML projects, collaborating with developers, learning from real-world codebases, and sharing knowledge with the developer community.
-
-## Connect With Me
-
-- **GitHub:** [NisarAhmad7](https://github.com/NisarAhmad7)
-- **LinkedIn:** [Nisar Ahmad Zamani](https://www.linkedin.com/in/nisar-ahmad-zamani-7b10b63a/)
-- **Hugging Face:** [NisarZamani7](https://huggingface.co/NisarZamani7)
-- **X:** [NisarZamani7](https://x.com/NisarZamani7)
+### 🔝 Top Contributed Repo
+![](https://github-contributor-stats.vercel.app/api?username=NisarAhmad7&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
 ---
+[![](https://komarev.com/ghpvc/?username=NisarAhmad7&icon=0&color=0)](https://visitcount.itsvg.in)
 
-*Learning continuously, building intelligently, and growing through engineering.*
+  ## 💰 You can help me by Donating
+  [![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/github: [NisarAhmad7]) 
+
+  
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
