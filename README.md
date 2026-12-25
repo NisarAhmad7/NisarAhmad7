@@ -55,7 +55,7 @@ I'm open to remote opportunities and collaboration on AI/ML projects.
 
 ## Experience
 **AI & Machine Learning Intern**  
-RANA Dourokhshan Academy | 2 months
+RANA Dourokhshan Academy | 8 months
 - Developed and evaluated machine learning models using Python and scikit-learn.
 - Prepared datasets, performed exploratory data analysis, and engineered features for model training.
 - 
