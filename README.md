@@ -53,19 +53,7 @@ I'm open to remote opportunities and collaboration on AI/ML projects.
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-## Experience
 
-**AI & Machine Learning Intern**  
-RANA Dourokhshan Academy | 8 months
-- Developed and evaluated machine learning models using Python and scikit-learn.
-- Prepared datasets, performed exploratory data analysis, and engineered features for model training.
-
-## Selected Projects
-
-- **ShopMind AI** — Multi-agent shopping assistant for product search, image analysis, ratings, and checkout. Built with LangGraph, SQLite, and Docker.
-- **CodePilotAI** — Multi-agent system for generating software projects. Coordinates Planner, Architect, and Coder agents using LangGraph and Pydantic.
-- **AgriVision AI Assistant** — Plant disease classification with a PyTorch CNN, paired with an LLM assistant and a Streamlit interface.
-- **Medicine Recommendation System** — NLP-based application that retrieves relevant medicine information using text similarity.
 
 ## GitHub Stats
 
