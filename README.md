@@ -1,76 +1,112 @@
-# Nisar Ahmad Zamani
+&#x20;\<div align="center">
 
-**AI/ML Engineer | Machine Learning | NLP | LLM Applications | Agentic AI**
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&height=220&color=0:101827,50:164E63,100:312E81&text=Nisar%20Ahmad%20Zamani&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=AI%20%2F%20Machine%20Learning%20Engineer&descAlignY=58&descSize=18](https://capsule-render.vercel.app/api?type=waving\&height=220\&color=0:101827,50:164E63,100:312E81\&text=Nisar%20Ahmad%20Zamani\&fontSize=42\&fontColor=FFFFFF\&fontAlignY=38\&desc=AI%20%2F%20Machine%20Learning%20Engineer\&descAlignY=58\&descSize=18)" />
 
-I build practical AI applications, from machine learning models and NLP systems to LLM-powered agents and RAG applications.
+\<br/>
 
-My work focuses on developing intelligent systems, integrating models into applications, and turning technical ideas into usable software. I primarily work with Python and PyTorch, alongside tools such as LangChain, LangGraph, FastAPI, and Docker.
+\<a href="[https://readme-typing-svg.demolab.com](https://readme-typing-svg.demolab.com)">
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Machine+Learning+%7C+Deep+Learning;Natural+Language+Processing;LLMs+%7C+RAG+%7C+AI+Agents;Building+Practical+AI+Applications](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=17\&duration=3000\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=650\&lines=Machine+Learning+%7C+Deep+Learning;Natural+Language+Processing;LLMs+%7C+RAG+%7C+AI+Agents;Building+Practical+AI+Applications)" />
+\</a>
 
-I'm interested in solving practical engineering problems, contributing to open-source projects, and collaborating with teams building AI-driven products.
+\<br/>
 
-## Technical Skills
+\<a href="[https://github.com/NisarAhmad7](https://github.com/NisarAhmad7)">
+\<img src="[https://komarev.com/ghpvc/?username=NisarAhmad7&style=flat-square&color=0891b2&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=NisarAhmad7\&style=flat-square\&color=0891b2\&label=PROFILE+VIEWS)" />
+\</a>
 
-**Programming:** Python
+\<a href="[https://github.com/NisarAhmad7?tab=followers](https://github.com/NisarAhmad7?tab=followers)">
+\<img src="[https://img.shields.io/github/followers/NisarAhmad7?style=flat-square&color=6366f1&label=Followers](https://img.shields.io/github/followers/NisarAhmad7?style=flat-square\&color=6366f1\&label=Followers)" />
+\</a>
 
-**Machine Learning:** Scikit-learn, PyTorch, supervised learning, unsupervised learning, model evaluation
+\</div>
 
-**Deep Learning & NLP:** Neural Networks, CNNs, Transformers, Hugging Face, text classification, fine-tuning
+---
 
-**LLM Engineering:** LangChain, LangGraph, RAG, AI Agents, tool calling, multi-agent workflows
+## About
 
-**Backend & Deployment:** FastAPI, Streamlit, Docker, Git, GitHub
+AI/ML Engineer focused on machine learning, deep learning, natural language processing, and LLM-powered applications.
 
-## Selected Projects
+I work primarily with Python and PyTorch, exploring ways to build reliable intelligent systems and integrate modern AI technologies into practical software.
 
-### CodePilotAI
-A multi-agent application that uses LLMs and LangGraph to plan, design, and generate software projects.
+Currently focused on:
 
-**Technologies:** Python, LangGraph, LLMs, Pydantic
+- Machine Learning and Deep Learning
+- Natural Language Processing and Transformers
+- Large Language Models and RAG
+- Agentic AI and multi-agent systems
+- Model deployment and AI application development
+- Open-source software and engineering practices
 
-[Repository](https://github.com/NisarAhmad7/CodePilotAI)
+---
 
-### AI Shopping Assistant
-An LLM-powered shopping application that supports product search, image analysis, product ratings, and order workflows through agent-based tools.
+## Technology Stack
 
-**Technologies:** Python, LangGraph, LangChain, SQLite, Vision LLMs
+\<div align="center">
 
-[Live Application](https://huggingface.co/spaces/NisarZamani7/AI-Shopping-Assistant)
+\<img src="[https://skillicons.dev/icons?i=python,pytorch,sklearn,docker,fastapi,git,github,linux,vscode&perline=9](https://skillicons.dev/icons?i=python,pytorch,sklearn,docker,fastapi,git,github,linux,vscode\&perline=9)" />
 
-### AgriVision AI Assistant
-A plant disease classification application combining a trained CNN model with an interactive interface and LLM-powered assistance.
+\<br/>\<br/>
 
-**Technologies:** Python, PyTorch, CNN, Streamlit, LangChain
+\<img src="[https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square)" />
+\<img src="[https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square)" />
+\<img src="[https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square\&logo=huggingface\&logoColor=black)" />
+\<img src="[https://img.shields.io/badge/Transformers-2563EB?style=flat-square](https://img.shields.io/badge/Transformers-2563EB?style=flat-square)" />
+\<img src="[https://img.shields.io/badge/RAG-0891B2?style=flat-square](https://img.shields.io/badge/RAG-0891B2?style=flat-square)" />
+\<img src="[https://img.shields.io/badge/LLM%20Applications-6366F1?style=flat-square](https://img.shields.io/badge/LLM%20Applications-6366F1?style=flat-square)" />
 
-[Repository](https://github.com/NisarAhmad7/AgriVision-AI-Assistant)
+\</div>
 
-### TeleCare AI
-A retrieval-augmented generation application for telecom support, using a vector database and an LLM to retrieve and answer questions from relevant documentation.
+---
 
-**Technologies:** Python, RAG, ChromaDB, Hugging Face, Groq, Docker
+## GitHub Analytics
 
-[Explore my repositories](https://github.com/NisarAhmad7?tab=repositories)
+\<div align="center">
 
-## GitHub Activity
+\<a href="[https://github.com/NisarAhmad7](https://github.com/NisarAhmad7)"> \<img height="170" src="[https://github-readme-stats.vercel.app/api?username=NisarAhmad7&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=818CF8&text_color=C9D1D9&rank_icon=github](https://github-readme-stats.vercel.app/api?username=NisarAhmad7\&show_icons=true\&hide_border=true\&bg_color=0D1117\&title_color=38BDF8\&icon_color=818CF8\&text_color=C9D1D9\&rank_icon=github)" /> \</a>
 
-<div align="center">
+\<a href="[https://github.com/NisarAhmad7](https://github.com/NisarAhmad7)"> \<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=NisarAhmad7&layout=compact&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9](https://github-readme-stats.vercel.app/api/top-langs/?username=NisarAhmad7\&layout=compact\&hide_border=true\&bg_color=0D1117\&title_color=38BDF8\&text_color=C9D1D9)" /> \</a>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=NisarAhmad7&show_icons=true&theme=transparent&hide_border=true" alt="GitHub statistics"/>
+\<br/>\<br/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NisarAhmad7&layout=compact&theme=transparent&hide_border=true" alt="Most used languages"/>
+\<img width="75%" src="[https://streak-stats.demolab.com?user=NisarAhmad7&hide_border=true&background=0D1117&ring=38BDF8&fire=818CF8&currStreakLabel=38BDF8&sideLabels=C9D1D9&dates=8B949E](https://streak-stats.demolab.com?user=NisarAhmad7\&hide_border=true\&background=0D1117\&ring=38BDF8\&fire=818CF8\&currStreakLabel=38BDF8\&sideLabels=C9D1D9\&dates=8B949E)" />
 
-</div>
+\</div>
 
-## Open Source
+---
 
-I contribute to open-source projects to improve my engineering practices, understand production codebases, and collaborate with other developers.
+## Contribution Activity
 
-[GitHub Contributions](https://github.com/NisarAhmad7?tab=contributions)
+\<div align="center">
+
+\<img width="100%" src="[https://github-readme-activity-graph.vercel.app/graph?username=NisarAhmad7&bg_color=0D1117&color=38BDF8&line=818CF8&point=FFFFFF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=NisarAhmad7\&bg_color=0D1117\&color=38BDF8\&line=818CF8\&point=FFFFFF\&area=true\&hide_border=true)" />
+
+\<br/>\<br/>
+
+\<img width="100%" src="./profile-3d-contrib/profile-night-rainbow\.svg" />
+
+\<br/>\<br/>
+
+\<img width="100%" src="[https://raw.githubusercontent.com/NisarAhmad7/NisarAhmad7/output/github-snake-dark.svg](https://raw.githubusercontent.com/NisarAhmad7/NisarAhmad7/output/github-snake-dark.svg)" />
+
+\</div>
+
+---
 
 ## Connect
 
-- [LinkedIn](https://www.linkedin.com/in/nisar-ahmad-zamani-7b10b63a9/)
-- [GitHub](https://github.com/NisarAhmad7)
-- [Hugging Face](https://huggingface.co/NisarZamani7)
-- [X](https://x.com/NisarZamani7)
+\<div align="center">
 
-**Open to remote AI/ML opportunities, engineering internships, and open-source collaboration.**
+\<a href="[https://github.com/NisarAhmad7](https://github.com/NisarAhmad7)">GitHub\</a>   ·  
+\<a href="[https://www.linkedin.com/in/nisar-ahmad-zamani-7b10b63a9/](https://www.linkedin.com/in/nisar-ahmad-zamani-7b10b63a9/)">LinkedIn\</a>   ·  
+\<a href="[https://huggingface.co/NisarZamani7](https://huggingface.co/NisarZamani7)">Hugging Face\</a>   ·  
+\<a href="[https://x.com/NisarZamani7](https://x.com/NisarZamani7)">X\</a>
+
+\<br/>\<br/>
+
+Open to remote AI/ML opportunities, engineering internships, and open-source collaboration.
+
+\<br/>
+
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:101827,50:164E63,100:312E81&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:101827,50:164E63,100:312E81\&height=100\&section=footer)" />
+
+\</div>
