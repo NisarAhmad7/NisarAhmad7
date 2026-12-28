@@ -1,60 +1,76 @@
-# Hi, I'm Nisar Ahmad Zamani 👋
+# Nisar Ahmad Zamani
 
-**AI/ML Engineer | NLP | Deep Learning | Agentic AI**
+**AI/ML Engineer | Machine Learning | NLP | LLM Applications | Agentic AI**
 
-I build practical AI applications, from training machine learning models to developing LLM-powered agents and RAG systems.
+I build practical AI applications, from machine learning models and NLP systems to LLM-powered agents and RAG applications.
 
-My work combines deep learning, NLP, and backend development to turn AI models into usable applications with APIs and interactive interfaces.
+My work focuses on developing intelligent systems, integrating models into applications, and turning technical ideas into usable software. I primarily work with Python and PyTorch, alongside tools such as LangChain, LangGraph, FastAPI, and Docker.
 
-I'm open to remote opportunities and collaboration on AI/ML projects.
+I'm interested in solving practical engineering problems, contributing to open-source projects, and collaborating with teams building AI-driven products.
 
-## Connect with me
+## Technical Skills
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nisar-ahmad-zamani-7b10b63a9/)
-[![X](https://img.shields.io/badge/X-black?style=flat&logo=x&logoColor=white)](https://x.com/NisarZamani7)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:nisarahmadzamani77@gmail.com)
+**Programming:** Python
 
-## Tech Stack
+**Machine Learning:** Scikit-learn, PyTorch, supervised learning, unsupervised learning, model evaluation
 
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
-![NLTK](https://img.shields.io/badge/NLTK-2E7D32?style=for-the-badge)
-![Deep Learning](https://img.shields.io/badge/Deep%20Learning-2563EB?style=for-the-badge)
-![Neural Networks](https://img.shields.io/badge/Neural%20Networks-2563EB?style=for-the-badge)
-![CNNs](https://img.shields.io/badge/CNNs-2563EB?style=for-the-badge)
-![NLP](https://img.shields.io/badge/NLP-2563EB?style=for-the-badge)
-![Transformers](https://img.shields.io/badge/Transformers-2563EB?style=for-the-badge)
-![Fine-Tuning](https://img.shields.io/badge/Fine--Tuning-2563EB?style=for-the-badge)
-![Tokenization](https://img.shields.io/badge/Tokenization-2563EB?style=for-the-badge)
-![TF-IDF](https://img.shields.io/badge/TF--IDF-2563EB?style=for-the-badge)
-![Embeddings](https://img.shields.io/badge/Embeddings-2563EB?style=for-the-badge)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge)
-![LLMs](https://img.shields.io/badge/LLMs-6D28D9?style=for-the-badge)
-![RAG](https://img.shields.io/badge/RAG-6D28D9?style=for-the-badge)
-![AI Agents](https://img.shields.io/badge/AI%20Agents-6D28D9?style=for-the-badge)
-![Tool Calling](https://img.shields.io/badge/Tool%20Calling-6D28D9?style=for-the-badge)
-![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-6D28D9?style=for-the-badge)
-![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
-![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6B6B?style=for-the-badge)
-![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-333333?style=for-the-badge&logo=flask&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Hugging Face Spaces](https://img.shields.io/badge/Hugging%20Face%20Spaces-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+**Deep Learning & NLP:** Neural Networks, CNNs, Transformers, Hugging Face, text classification, fine-tuning
 
+**LLM Engineering:** LangChain, LangGraph, RAG, AI Agents, tool calling, multi-agent workflows
 
+**Backend & Deployment:** FastAPI, Streamlit, Docker, Git, GitHub
 
-## GitHub Stats
+## Selected Projects
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=NisarAhmad7&theme=dark&hide_rank=true)
+### CodePilotAI
+A multi-agent application that uses LLMs and LangGraph to plan, design, and generate software projects.
+
+**Technologies:** Python, LangGraph, LLMs, Pydantic
+
+[Repository](https://github.com/NisarAhmad7/CodePilotAI)
+
+### AI Shopping Assistant
+An LLM-powered shopping application that supports product search, image analysis, product ratings, and order workflows through agent-based tools.
+
+**Technologies:** Python, LangGraph, LangChain, SQLite, Vision LLMs
+
+[Live Application](https://huggingface.co/spaces/NisarZamani7/AI-Shopping-Assistant)
+
+### AgriVision AI Assistant
+A plant disease classification application combining a trained CNN model with an interactive interface and LLM-powered assistance.
+
+**Technologies:** Python, PyTorch, CNN, Streamlit, LangChain
+
+[Repository](https://github.com/NisarAhmad7/AgriVision-AI-Assistant)
+
+### TeleCare AI
+A retrieval-augmented generation application for telecom support, using a vector database and an LLM to retrieve and answer questions from relevant documentation.
+
+**Technologies:** Python, RAG, ChromaDB, Hugging Face, Groq, Docker
+
+[Explore my repositories](https://github.com/NisarAhmad7?tab=repositories)
+
+## GitHub Activity
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=NisarAhmad7&show_icons=true&theme=transparent&hide_border=true" alt="GitHub statistics"/>
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NisarAhmad7&layout=compact&theme=transparent&hide_border=true" alt="Most used languages"/>
+
+</div>
+
+## Open Source
+
+I contribute to open-source projects to improve my engineering practices, understand production codebases, and collaborate with other developers.
+
+[GitHub Contributions](https://github.com/NisarAhmad7?tab=contributions)
+
+## Connect
+
+- [LinkedIn](https://www.linkedin.com/in/nisar-ahmad-zamani-7b10b63a9/)
+- [GitHub](https://github.com/NisarAhmad7)
+- [Hugging Face](https://huggingface.co/NisarZamani7)
+- [X](https://x.com/NisarZamani7)
+
+**Open to remote AI/ML opportunities, engineering internships, and open-source collaboration.**
