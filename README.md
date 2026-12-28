@@ -69,22 +69,6 @@ My current interests include:
 
 ---
 
-## GitHub Overview
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=NisarAhmad7&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=818CF8&text_color=C9D1D9&rank_icon=github" />
-
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NisarAhmad7&layout=compact&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9" />
-
-<br/><br/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=NisarAhmad7&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=818CF8&currStreakLabel=38BDF8" />
-
-</div>
-
----
-
 ## Contribution Activity
 
 <div align="center">
