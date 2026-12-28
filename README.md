@@ -72,9 +72,19 @@ My current interests include:
 
 <div align="center">
 
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=NisarAhmad7&bg_color=0D1117&color=38BDF8&line=818CF8&point=FFFFFF&area=true&hide_border=true" />
+
+<br/><br/>
+
 ### 3D Contribution Graph
 
-<img width="100%" src="https://raw.githubusercontent.com/NisarAhmad7/NisarAhmad7/main/profile-3d-contrib/profile-night-rainbow.svg" alt="3D GitHub Contribution Graph" />
+<img width="100%" src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D GitHub Contribution Graph" />
+
+<br/><br/>
+
+### Contribution Snake
+
+<img width="100%" src="https://raw.githubusercontent.com/NisarAhmad7/NisarAhmad7/output/github-snake-dark.svg" alt="GitHub Contribution Snake" />
 
 </div>
 
@@ -88,7 +98,7 @@ My current interests include:
 
 ### <a href="https://github.com/NisarAhmad7/CodePilotAI">CodePilotAI</a>
 
-An AI-powered multi-agent software engineer that generates software projects using automated planning, architecture, and coding.
+An AI-powered multi-agent system for software project planning, architecture, and code generation.
 
 **Technologies:** Python, LangGraph, LLMs, Pydantic
 
@@ -97,47 +107,49 @@ An AI-powered multi-agent software engineer that generates software projects usi
 
 ### <a href="https://github.com/NisarAhmad7/AI-Shopping-Assistant-">AI Shopping Assistant</a>
 
-An intelligent shopping assistant with product search, image understanding, ratings, and order workflows.
+An AI shopping assistant with product search, image understanding, customer ratings, and order workflows.
 
-**Technologies:** LangGraph, LangChain, SQLite, Vision AI
+**Technologies:** Python, LangGraph, LangChain, SQLite, Vision AI
 
 </td>
 </tr>
+
 <tr>
 <td width="50%" valign="top">
 
 ### <a href="https://github.com/NisarAhmad7/AgriVision-AI-Assistant">AgriVision AI Assistant</a>
 
-An AI-powered plant disease detection application that classifies plant diseases from leaf images.
+An AI application that detects plant diseases from leaf images and provides AI-powered assistance.
 
-**Technologies:** PyTorch, CNN, Streamlit, LangChain
+**Technologies:** Python, PyTorch, CNN, Streamlit, LangChain
 
 </td>
 <td width="50%" valign="top">
 
 ### <a href="https://github.com/NisarAhmad7/NeuroChat-AI">NeuroChat AI</a>
 
-An AI chatbot built from scratch using neural networks, text preprocessing, and intent classification.
+A chatbot project built with neural networks and natural language processing techniques.
 
 **Technologies:** Python, PyTorch, NLP
 
 </td>
 </tr>
+
 <tr>
 <td width="50%" valign="top">
 
 ### <a href="https://github.com/NisarAhmad7/Market-Segmentation-App-main">Market Segmentation</a>
 
-A machine learning application for discovering customer segments and analyzing financial behavior.
+A machine learning application for customer segmentation and data analysis.
 
-**Technologies:** Python, KMeans, PCA, Decision Trees
+**Technologies:** Python, Scikit-learn, KMeans, PCA
 
 </td>
 <td width="50%" valign="top">
 
 ### <a href="https://github.com/NisarAhmad7/Medicine-Recommendation-System-with-ML">Medicine Recommendation System</a>
 
-A machine learning-based healthcare recommendation project using symptom-related information.
+A machine learning project that uses symptom-related information for recommendation.
 
 **Technologies:** Python, Machine Learning, Scikit-learn
 
@@ -146,8 +158,6 @@ A machine learning-based healthcare recommendation project using symptom-related
 </table>
 
 <div align="center">
-
-<br/>
 
 <a href="https://github.com/NisarAhmad7?tab=repositories">
 <img src="https://img.shields.io/badge/Explore%20All%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white" />
